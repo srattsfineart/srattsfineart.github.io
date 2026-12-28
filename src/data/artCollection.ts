@@ -81,6 +81,38 @@ export type ArtCardSize =
 
 export const artCollection: ArtPiece[] = [ 
   new ArtPiece({
+    id: 49,
+    title: "Aela",
+    medium: "Oil on panel",
+    dimensions: "9 x 12 inches",
+    imageUrl: "/assets/images/Aela.jpg",
+    categories: ["Animals", "Figurative", "Commission"],
+    sold: true,
+    availableAsPrint: false,
+  }),
+  new ArtPiece({
+    id: 48,
+    title: "Chip-Chunk",
+    medium: "Oil on linen",
+    dimensions: "9 x 12 inches",
+    imageUrl: "/assets/images/Chip-Chunk.jpg",
+    categories: ["Animals", "Figurative"],
+    sold: false,
+    artPrice: 300,
+    availableAsPrint: true,
+  }),
+  new ArtPiece({
+    id: 47,
+    title: "The Watcher",
+    medium: "Oil on linen",
+    dimensions: "8 x 10 inches",
+    imageUrl: "/assets/images/The Watcher.jpg",
+    categories: ["Animals", "Figurative"],
+    sold: false,
+    artPrice: 250,
+    availableAsPrint: true,
+  }),
+  new ArtPiece({
     id: 46,
     title: "Whisperer in Training",
     medium: "Oil on panel",
@@ -248,6 +280,7 @@ export const artCollection: ArtPiece[] = [
     artPrice: 675,
   }),
   new ArtPiece({
+    showInGallery: false,
     id: 12,
     title: "Her American Dream",
     dimensions: "12 x 16 inches",
@@ -296,6 +329,7 @@ export const artCollection: ArtPiece[] = [
     artPrice: 250,
   }),
   new ArtPiece({
+    showInGallery: false,
     id: 9,
     title: "Evening Color",
     description: "Palette knife on unframed panel.",
@@ -351,6 +385,7 @@ export const artCollection: ArtPiece[] = [
     artPrice: 325,
   }),
   new ArtPiece({
+    showInGallery: false,
     id: 11,
     title: "Living an American Dream",
     description: "On unframed canvas.",
@@ -409,6 +444,7 @@ export const artCollection: ArtPiece[] = [
     artPrice: 375,
   }),
   new ArtPiece({
+    showInGallery: false,
     id: 22,
     title: "Under a Watchful Eye",
     description: "On unframed canvas.",
@@ -447,6 +483,7 @@ export const artCollection: ArtPiece[] = [
     availableAsCard: true,
   }),
   new ArtPiece({
+    showInGallery: false,
     id: 26,
     title: "Winding Aspen Trail",
     medium: "Oil on panel",
@@ -474,6 +511,7 @@ export const artCollection: ArtPiece[] = [
   //   availableAsCard: true,
   // }),
   new ArtPiece({
+    showInGallery: false,
     id: 28,
     title: "My American Dream",
     dimensions: "24 x 36 inches",

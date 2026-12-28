@@ -242,6 +242,22 @@ const Commissions = () => {
               >
                 <div className="rounded-lg overflow-hidden shadow-lg max-w-xs">
                   <img 
+                    src="/assets/images/Aela.jpg" 
+                    alt="Aela" 
+                    className="w-full h-auto object-cover"
+                  />
+                </div>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.4 }}
+                className="flex-shrink-0"
+              >
+                <div className="rounded-lg overflow-hidden shadow-lg max-w-xs">
+                  <img 
                     src="/assets/images/Mo.jpg" 
                     alt="Mo" 
                     className="w-full h-auto object-cover"
