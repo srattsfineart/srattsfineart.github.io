@@ -129,7 +129,8 @@ export const artCollection: ArtPiece[] = [
     dimensions: "6 x 8 inches",
     imageUrl: "/assets/images/After Chrysalis.jpg",
     categories: ["Figurative"],
-    sold: true,
+    sold: false,
+    artPrice: 75,
     availableAsPrint: true,
   }),
   new ArtPiece({
@@ -344,7 +345,7 @@ export const artCollection: ArtPiece[] = [
     description: "On unframed canvas.",
     imageUrl: "/assets/images/Maricopa Wild Horses.jpg",
     categories: ["Animals"],
-    artPrice: 160,
+    artPrice: 200,
     availableAsPrint: true,
     availableAsCard: true,
   }),
